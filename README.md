@@ -22,10 +22,12 @@ Muestra subtotal, descuento, recargo y total a pagar en pesos dominicanos con do
 ## Capturas del proyecto
 
 ### 1. Formulario inicial
-![Formulario inicial](capturas/Captura%201.png)
+![Formulario inicial](./capturas/Captura%201.png)
 
 ### 2. Cálculo realizado
-![Cálculo realizado](capturas/Captura%202.png)
+![Cálculo realizado](./capturas/Captura%202.png)
 
 ### 3. Validación de datos
-![Validación](capturas/Captura%203.png)
+![Validación](./capturas/Captura%203.png)
+
+
